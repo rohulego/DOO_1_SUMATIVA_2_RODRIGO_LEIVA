@@ -12,7 +12,7 @@
 ## 📘 Descripción general del sistema
 Este proyecto corresponde a la Actividad Sumativa 2 de la asignatura *Desarrollo Orientado a Objetos I* correspondiente a la semana 3.
 En esta ocasión nos centramos en la organización modular utilizando una estructura de datos propia.
-Principalmente, organizamos la información de la empresa con un archivo de texto como cinco atributos separados con comas (,) y utilizamos un gestor de datos para leer este archivo, agregarlos a una lista para poder recorrerla, mostrarno toda la información.
+Principalmente, organizamos la información de la empresa con un archivo de texto con cinco atributos separados con comas (,) y utilizamos un gestor de datos para leer este archivo, agregarlos a una lista para poder recorrerla, mostrarno toda la información.
 Además, este programa nos permite filtrar por atributo, osea, mostrar en pantalla que tour corresponde al tipo buscado o al guía a cargo.
 
 ---
