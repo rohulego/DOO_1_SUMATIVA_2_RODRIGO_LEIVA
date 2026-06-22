@@ -1,0 +1,5 @@
+Excursión a los rios,Aventura,50000,Rodrigo Leiva,17367640-9
+Excursión a los lagos,Aventura,45000,Juanito,12345678-9
+Paseo Patrimonial,Cultural,15000,Rodrigo Leiva,17367640-9
+Ruta Gastronómica,Gastronomía,25000,Rodrigo Leiva,17367640-9
+Ruta Artística,Cultural,20000,Juanito,12345678-9
